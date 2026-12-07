@@ -19,7 +19,7 @@ transfer_minutes = transfer_seconds / 60
 print("\n===> (Storage and Transfer Estimate) <===")
 print("Student:", student_name)
 print("Total storage (MB):", total_mb)
-print("Approx. total storage (GB):", total_Gb)
+print("Estimated total storage (GB):", total_Gb)
 print("Total data (megabits):", total_megabits)
 print("Ideal transfer time (seconds):", transfer_seconds)
 print("Ideal transfer time (minutes):", transfer_minutes)
