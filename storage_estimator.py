@@ -2,7 +2,7 @@
 # This program estimates storage requirements and ideal upload time.
 # The calculation assumes 1 GB = 1024 MB and 1 byte = 8 bits.
 
-student_name = input("Enter your good name: ")
+student_name = input("Enter your good Name: ")
 file_count = int(input("Enter number of files: "))
 average_size_mb = float(input("Enter average file size in MB: "))
 upload_speed_mbps = float(input("Enter upload speed in Mbps: "))
