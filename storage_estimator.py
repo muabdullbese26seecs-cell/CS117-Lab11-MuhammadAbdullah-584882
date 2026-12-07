@@ -9,7 +9,7 @@ upload_speed_mbps = float(input("Enter upload speed in Mbps: "))
 
 # Calculate the total size of all files.
 total_mb = file_count * average_size_mb
-total_gb = total_mb / 1024
+total_Gb = total_mb / 1024
 
 # Convert megabytes to megabits before calculating transfer time.
 total_megabits = total_mb * 8
@@ -19,7 +19,7 @@ transfer_minutes = transfer_seconds / 60
 print("\n===> (Storage and Transfer Estimate) <===")
 print("Student:", student_name)
 print("Total storage (MB):", total_mb)
-print("Approx. total storage (GB):", total_gb)
+print("Approx. total storage (GB):", total_Gb)
 print("Total data (megabits):", total_megabits)
 print("Ideal transfer time (seconds):", transfer_seconds)
 print("Ideal transfer time (minutes):", transfer_minutes)
